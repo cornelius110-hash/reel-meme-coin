@@ -1,0 +1,37 @@
+/* $REEL Brand Colors - CSS Variables */
+
+:root {
+  /* Primary */
+  --reel-black: #0A0A0A;
+  --reel-gold: #FFD700;
+  --reel-silver: #C0C0C0;
+  
+  /* Secondary */
+  --reel-orange: #FF4500;
+  --reel-white: #FFFFFF;
+  --reel-red: #8B0000;
+  
+  /* Gradients */
+  --gradient-gold: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  --gradient-dark: linear-gradient(180deg, #0A0A0A 0%, #1A1A1A 100%);
+  --gradient-burn: linear-gradient(90deg, #FF4500 0%, #FFD700 100%);
+  
+  /* Usage */
+  --bg-primary: var(--reel-black);
+  --bg-secondary: #1A1A1A;
+  --text-primary: var(--reel-white);
+  --text-secondary: var(--reel-silver);
+  --accent-primary: var(--reel-gold);
+  --accent-danger: var(--reel-orange);
+  --accent-vote: var(--reel-red);
+}
+
+/* Dark mode is default, but support light */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-primary: #F5F5F5;
+    --bg-secondary: #FFFFFF;
+    --text-primary: #0A0A0A;
+    --text-secondary: #4A4A4A;
+  }
+}

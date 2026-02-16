@@ -1,0 +1,20 @@
+<!-- $REEL Logo SVG - Concept 3: Minimalist -->
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="miniGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="100%" style="stop-color:#FFA500"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer circle -->
+  <circle cx="64" cy="64" r="56" stroke="url(#miniGold)" stroke-width="6" fill="none"/>
+  
+  <!-- Three reel holes -->
+  <circle cx="64" cy="28" r="8" fill="url(#miniGold)"/>
+  <circle cx="32" cy="84" r="8" fill="url(#miniGold)"/>
+  <circle cx="96" cy="84" r="8" fill="url(#miniGold)"/>
+  
+  <!-- Center dot -->
+  <circle cx="64" cy="64" r="12" fill="url(#miniGold)"/>
+</svg>

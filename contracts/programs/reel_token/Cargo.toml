@@ -1,0 +1,26 @@
+[package]
+name = "reel-token"
+version = "1.0.0"
+description = "$REEL Token - SPL Token with burn functionality"
+edition = "2021"
+authors = ["REEL Team <team@reelcoin.io>"]
+license = "MIT"
+repository = "https://github.com/reelcoin/reel-meme-coin"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "reel_token"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = { version = "0.32.1", features = ["init-if-needed"] }
+anchor-spl = "0.32.1"
+
+[dev-dependencies]
+anchor-client = "0.32.1"

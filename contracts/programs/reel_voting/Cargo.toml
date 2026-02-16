@@ -1,0 +1,28 @@
+[package]
+name = "reel-voting"
+version = "1.0.0"
+description = "$REEL Voting Contract - Quadratic voting implementation"
+edition = "2021"
+authors = ["REEL Team <team@reelcoin.io>"]
+license = "MIT"
+repository = "https://github.com/reelcoin/reel-meme-coin"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "reel_voting"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = { version = "0.32.1", features = ["init-if-needed"] }
+anchor-spl = "0.32.1"
+reel-token = { path = "../reel_token", features = ["cpi"] }
+reel-treasury = { path = "../reel_treasury", features = ["cpi"] }
+
+[dev-dependencies]
+anchor-client = "0.32.1"

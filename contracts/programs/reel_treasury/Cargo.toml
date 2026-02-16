@@ -1,0 +1,27 @@
+[package]
+name = "reel-treasury"
+version = "1.0.0"
+description = "$REEL Treasury Contract - Fee collection and management"
+edition = "2021"
+authors = ["REEL Team <team@reelcoin.io>"]
+license = "MIT"
+repository = "https://github.com/reelcoin/reel-meme-coin"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "reel_treasury"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = { version = "0.32.1", features = ["init-if-needed"] }
+anchor-spl = "0.32.1"
+reel-token = { path = "../reel_token", features = ["cpi"] }
+
+[dev-dependencies]
+anchor-client = "0.32.1"
